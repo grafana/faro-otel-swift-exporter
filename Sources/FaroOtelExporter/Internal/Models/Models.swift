@@ -132,8 +132,12 @@ struct FaroPayload: Encodable {
             let codingKey = DynamicCodingKey(key: key)
 
             // Try special handlers first
-            if try encodeTraceSpanID(value, forKey: codingKey, into: &container) { continue }
-            if try encodeSpanKind(value, forKey: codingKey, into: &container) { continue }
+            if try encodeTraceSpanID(value, forKey: codingKey, into: &container) {
+                continue
+            }
+            if try encodeSpanKind(value, forKey: codingKey, into: &container) {
+                continue
+            }
 
             // If not a special key, handle standard types
             if let arrayValue = value as? [Any] {

@@ -5,7 +5,7 @@
 --wraparguments before-first
 --wrapelements before-first
 --stripunusedargs closure-only
---disable blankLinesAtStartOfScope,blankLinesAtEndOfScope,redundantSelf
+--disable blankLinesAtEndOfScope,redundantSelf
 --enable indent
 
 # Add specific formatting rules here if needed, e.g.
